@@ -1,0 +1,42 @@
+{
+  "data_points": 27,
+  "metrics": {
+    "r2": 0.9978587798492575,
+    "rmse": 0.48423797842908434,
+    "mae": 0.31629629629640554,
+    "cv_r2": 0.9951822546608226,
+    "cv_rmse": 0.7263569676441519,
+    "cv_mae": 0.47444444444481093
+  },
+  "best_solution": {
+    "best_fitness": 39.9503888214461,
+    "best_T": 36.265032044706885,
+    "best_H": 50.0,
+    "best_SC": 10.0,
+    "best_normalized": [
+      0.3132516022353443,
+      0.0,
+      0.9999999999999998
+    ]
+  },
+  "factor_analysis": {
+    "top_main_effect": {
+      "feature": "T",
+      "effect_range": 33.36361792847518,
+      "local_sensitivity": 8.081713076534116e-09
+    },
+    "top_interaction": {
+      "pair": "H-SC",
+      "interaction_max_abs": 20.462062782201542
+    }
+  },
+  "artifacts": {
+    "fit_png": "E:\\湖南大学\\项目\\参赛项目原代码（undemo）\\2025华数杯\\github_showcase\\outputs\\figures\\01_surrogate_fit.png",
+    "convergence_png": "E:\\湖南大学\\项目\\参赛项目原代码（undemo）\\2025华数杯\\github_showcase\\outputs\\figures\\02_convergence.png",
+    "surface_png": "E:\\湖南大学\\项目\\参赛项目原代码（undemo）\\2025华数杯\\github_showcase\\outputs\\figures\\03_response_surfaces.png",
+    "factor_png": "E:\\湖南大学\\项目\\参赛项目原代码（undemo）\\2025华数杯\\github_showcase\\outputs\\figures\\04_factor_analysis.png",
+    "partial_png": "E:\\湖南大学\\项目\\参赛项目原代码（undemo）\\2025华数杯\\github_showcase\\outputs\\figures\\05_partial_dependence.png",
+    "cover_gif": "E:\\湖南大学\\项目\\参赛项目原代码（undemo）\\2025华数杯\\github_showcase\\outputs\\gif\\hs2025_cover.gif",
+    "process_gif": "E:\\湖南大学\\项目\\参赛项目原代码（undemo）\\2025华数杯\\github_showcase\\outputs\\gif\\hs2025_process_story.gif"
+  }
+}
